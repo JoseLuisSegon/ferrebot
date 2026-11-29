@@ -1,3 +1,18 @@
+# WEEK 16 — HARDENING PLAN (29 November 2026, before code changes)
+User: hardware-store replenishment employee. Hypothesis: local authorization may be mistaken for supplier receipt, leading to unsupported customer commitments. Blueprint requires correction/refusal and separate receipt status. Success: ambiguous fixture cannot confirm; resolved fixture clearly says local only and supplier not contacted; no real dispatch. Scope cut: no new features, integrations, persistence or claims of market validation. Existing Next.js/React/Tailwind client fixture on Vercel. Reuse previous visual and architecture; no new image-generated mockup completed yet.
+Tests planned: fresh browser core fixture (688 MXN); ambiguous and unsent edits blocked; phone/keyboard and interruption with explicit local-only handoff; creative claim gate rejects unsupported 'supplier received the order'; record actual results separately, never publish claim. Consenting employee observation remains pending. Security: synthetic data only, length validation, no backend or real transactions; full repository secret audit pending.
+```mermaid
+flowchart TD
+ A[Employee enters fictional request] --> B{Exact resolved fixture?}
+ B -->|No| C[Hold or correct locally]
+ B -->|Yes| D[Employee authorizes sample]
+ D --> E[Local simulation only]
+ E --> F[Supplier receipt not sent or verified]
+```
+Benchmarks: Choco preserves familiar channels; Pepper supports review/correction; Oracle separates approval from acknowledgment. Mexico adaptation is unvalidated; compare existing WhatsApp routine before claiming value. Three-year direction unchanged: validate need and payer, then conditional authenticated integration, then scale only with evidence. No real user evidence or new test results claimed.
+
+---
+
 # WEEK 15 - DISTRIBUTION | FERREBOT LAUNCH PLAYBOOK
 
 **Author:** José Luis Segon Bustamante | **Role:** Adversary | **Status:** Pre-implementation plan and source-backed hypotheses, 22 November 2026.
