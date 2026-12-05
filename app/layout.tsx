@@ -1,10 +1,11 @@
+import Link from 'next/link'
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
   title: 'FerreBot Control Room',
-  description: 'WhatsApp-native B2B ordering simulator for Mexican ferreterías.',
+  description: 'Academic fixed-fixture order review simulator for Mexican ferreterías.',
   generator: 'v0.app',
   icons: {
     icon: [
@@ -41,6 +42,7 @@ export default function RootLayout({
   return (
     <html lang="es" className="bg-background">
       <body className="antialiased">
+        <nav aria-label="FerreBot navigation" className="flex flex-wrap gap-4 border-b px-5 py-3 text-sm">{[['/','Home / Demo / Dashboard'],['/pricing','Pricing'],['/about','Defense'],['/launch','Distribution'],['/docs','Evidence & roadmap']].map(([href,label])=><Link key={href} href={href} className="underline underline-offset-4">{label}</Link>)}</nav>
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
